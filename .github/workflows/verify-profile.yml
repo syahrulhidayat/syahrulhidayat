@@ -1,0 +1,29 @@
+name: Verify Profile Assets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate SVG XML and README integrity
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          for svg in ["assets/header-dark.svg", "assets/header-light.svg"]:
+              path = Path(svg)
+              assert path.exists(), f"Missing {svg}"
+              ET.fromstring(path.read_text(encoding='utf-8'))
+
+          readme = Path("README.md").read_text(encoding="utf-8")
+          assert "TBD" not in readme, "Unresolved TBD placeholder found"
+          assert "Placeholder" not in readme, "Unresolved Placeholder found"
+          assert "10.5281/zenodo.24534344" in readme, "Missing Zenodo DOI"
+          print("Profile assets and README checks passed.")
+          PY
