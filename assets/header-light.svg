@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Muhamad Syahrul Hidayat Engineering Header">
+  <defs>
+    <pattern id="grid-light" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#eaeef2" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bar-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="100%" stop-color="#218bff"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="188" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="186" rx="9" fill="url(#grid-light)" opacity="0.55"/>
+  <rect x="32" y="34" width="4" height="122" rx="2" fill="url(#bar-light)"/>
+  <text x="52" y="72" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.4">Muhamad Syahrul Hidayat</text>
+  <text x="52" y="102" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Computational Physics (UGM)  &#183;  C++20 Numerical Cores  &#183;  AI Systems &amp; Scientific Infrastructure</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="52" y="122" width="136" height="26" rx="5" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+    <text x="120" y="139" text-anchor="middle" fill="#24292f">C++20 / OpenMP</text>
+    <rect x="198" y="122" width="144" height="26" rx="5" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+    <text x="270" y="139" text-anchor="middle" fill="#24292f">AVX2 / CUDA FP64</text>
+    <rect x="352" y="122" width="148" height="26" rx="5" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+    <text x="426" y="139" text-anchor="middle" fill="#24292f">Electronic Structure</text>
+    <rect x="510" y="122" width="166" height="26" rx="5" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+    <text x="593" y="139" text-anchor="middle" fill="#24292f">FastAPI / Docker / CI</text>
+  </g>
+  <g transform="translate(730, 38)" opacity="0.92">
+    <rect x="0" y="0" width="134" height="114" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <text x="14" y="24" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">KERNEL TELEMETRY</text>
+    <line x1="14" y1="33" x2="120" y2="33" stroke="#d0d7de" stroke-width="1"/>
+    <text x="14" y="54" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">MO RAM</text>
+    <text x="120" y="54" text-anchor="end" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">-72.3x</text>
+    <text x="14" y="76" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Q8_0 CPU</text>
+    <text x="120" y="76" text-anchor="end" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">505 tok/s</text>
+    <text x="14" y="98" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">CUDA RHF</text>
+    <text x="120" y="98" text-anchor="end" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">4.29x</text>
+  </g>
+</svg>
