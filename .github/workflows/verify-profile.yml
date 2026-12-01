@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate SVG XML and README integrity
+      - name: Validate SVG XML and README checks
         run: |
           python3 - <<'PY'
           import xml.etree.ElementTree as ET
@@ -22,8 +22,8 @@ jobs:
               ET.fromstring(path.read_text(encoding='utf-8'))
 
           readme = Path("README.md").read_text(encoding="utf-8")
-          assert "TBD" not in readme, "Unresolved TBD placeholder found"
-          assert "Placeholder" not in readme, "Unresolved Placeholder found"
+          for banned in ["TBD", "Placeholder", "spearheaded", "passionate", "cutting-edge"]:
+              assert banned.lower() not in readme.lower(), f"Banned token found: {banned}"
           assert "10.5281/zenodo.24534344" in readme, "Missing Zenodo DOI"
-          print("Profile assets and README checks passed.")
+          print("Profile assets, XML, and README quality gates passed.")
           PY
